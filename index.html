@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./styke.css">
+    <link rel="stylesheet" href="./style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
@@ -11,21 +11,87 @@
 </head>
 <body>
     <header class="header">
-        <div class="h-logo">
-            <img src="./assets/logo.jpg" alt="logo">
-            <p class="h-name">TechNova</p>
+        <div class="header-div">
+            <div class="h-logo">
+                <img src="./assets/logo.jpg" alt="logo">
+                <p class="h-name">TechNova</p>
+            </div>
+
+            <nav class="nav">
+                <a class="nav-a" href="#">Home</a>
+                <a class="nav-a" href="#">About</a>
+                <a class="nav-a" href="#">Services</a>
+                <a class="nav-a" href="#">Portfolio</a>
+                <a class="nav-a" href="#">Blog</a>
+                <a class="nav-a" href="#">Contact</a>
+            </nav>
+
+            <button  class="btn" type="button">Get Started</button>
         </div>
-
-        <nav class="nav">
-            <a class="nav-a" href="#">Home</a>
-            <a class="nav-a" href="#">About</a>
-            <a class="nav-a" href="#">Services</a>
-            <a class="nav-a" href="#">Portfolio</a>
-            <a class="nav-a" href="#">Blog</a>
-            <a class="nav-a" href="#">Contact</a>
-        </nav>
-
-        <button  class="btn" type="button">Get Started</button>
     </header>
+    <main class="main-page">
+        <section class="hero-section">
+            <div class="hero-dis">
+                <p class="h-intro">Build Fast.</p>
+                <p class="h-intro">Launch Faster.</p>
+                <p class="h-diss">TechNova is a modern digital agency helping startups and businesses build beautiful, fast and responsive websites that drive real results.</p>
+                <div class="btn-container">
+                    <button type="button" class="btn-services">Our Services</button>
+                    <button type="button" class="btn-watch">Watch Video</button>
+                </div>
+            </div>
+        </section>
+        <div class="section-2"><img src="./assets/hero-img.png" alt="hero-png"></div>
+    </main>
+    <section class="section-services">
+        <div class="diss-s">
+            <p class="diss-name">Our Services</p>
+            <p class="diss-p">We provide the best solutions to help your business grow.</p>
+        </div>
+        <div class="card">
+            <div class="cards">
+                <div style="background-color: rgba(99, 102, 241, 0.1); width: 56px; height: 56px; border-radius: 15px; display: flex; align-items: center; justify-content: center;">
+                    <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="20" height="14" x="2" y="3" rx="2" />
+                        <line x1="8" x2="16" y1="21" y2="21" />
+                        <line x1="12" x2="12" y1="17" y2="21" />
+                    </svg>
+                </div>
+                <p class="s-name">Web Design</p>
+                <p class="s-diss">Beautiful and modern designa that create amazing user experiences.</p>
+            </div>
+            <div class="cards">
+                <div style="background-color: rgba(99, 102, 241, 0.1); width: 56px; height: 56px; border-radius: 15px; display: flex; align-items: center; justify-content: center;">
+                    <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="16 18 22 12 16 6" />
+                        <polyline points="8 6 2 12 8 18" />
+                    </svg>
+                </div>
+                <p class="s-name">Web Development</p>
+                <p class="s-diss">Fast, secure and scalable websites built with best practices.</p>
+            </div>
+            <div class="cards">
+            <div style="background-color: rgba(99, 102, 241, 0.1); width: 56px; height: 56px; border-radius: 15px; display: flex; align-items: center; justify-content: center;">
+                <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" x2="18" y1="20" y2="10" />
+                    <line x1="12" x2="12" y1="20" y2="4" />
+                    <line x1="6" x2="6" y1="20" y2="14" />
+                </svg>
+            </div>
+                <p class="s-name">Digital Marketing</p>
+                <p class="s-diss">Data-driven marketing strategies that increase your brand visibility and growth.</p>
+            </div>
+            <div class="cards">
+                <div style="background-color: rgba(99, 102, 241, 0.1); width: 56px; height: 56px; border-radius: 15px; display: flex; align-items: center; justify-content: center;">
+                    <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+                        <path d="M12 18h.01" />
+                    </svg>
+                </div>
+                <p class="s-name">Mobile Apps</p>
+                <p class="s-diss">Cross-platform mobile apps that engage users and grow your business.</p>
+            </div>
+        </div>
+    </section>
 </body>
 </html>
