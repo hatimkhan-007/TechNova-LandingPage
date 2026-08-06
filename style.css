@@ -141,6 +141,10 @@
     background-color: #3B3BE9;
 }
 
+.btn:active{
+    scale: 0.95;;
+}
+
 .btn:hover{
     transform: translateY(-4px);
     background-color: lightcyan;
