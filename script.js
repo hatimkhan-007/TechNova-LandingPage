@@ -9,7 +9,3 @@ function displayUserInfo(user) {
   console.log(`Age: ${user.age}`);
   console.log(`Email: ${user.email}`);
 }
-
-displayUserInfo(user);
-
-// lets run this on the live server and see the output in the console.
